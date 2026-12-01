@@ -2,6 +2,10 @@
 
 The release numbering uses [semantic versioning](http://semver.org).
 
+## 4.0.0-xod.1
+
+- xip-online-applications build of 4.0.0: add `api.strategy`, `api.minReadySeconds`, `api.terminationGracePeriodSeconds` and `api.lifecycle`
+
 ## 4.0.0
 
 - update to cube 1.8.16

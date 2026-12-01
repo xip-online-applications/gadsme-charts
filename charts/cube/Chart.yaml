@@ -3,7 +3,7 @@ name: cube
 description: A Helm chart for Cube
 home: https://cube.dev
 type: application
-version: 4.0.0
+version: 4.0.0-xod.1
 appVersion: "1.8.16"
 keywords:
   - cubejs
