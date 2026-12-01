@@ -52,6 +52,29 @@ entries:
         - name: Chart Source
           url: https://github.com/gadsme/charts
     apiVersion: v2
+    appVersion: 1.5.3
+    created: "2026-12-01T08:39:00.458763546Z"
+    description: A Helm chart for Cube
+    digest: 60a8cb96b254f302da2df87b01763aa0e6656639d58e2020b72348f096517420
+    home: https://cube.dev
+    keywords:
+    - cubejs
+    - cube
+    maintainers:
+    - email: luc.vauvillier@gmail.com
+      name: Luc Vauvillier
+    name: cube
+    sources:
+    - https://github.com/cube-js/cube.js
+    type: application
+    urls:
+    - https://github.com/xip-online-applications/gadsme-charts/releases/download/cube-3.3.0-xod.1/cube-3.3.0-xod.1.tgz
+    version: 3.3.0-xod.1
+  - annotations:
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/gadsme/charts
+    apiVersion: v2
     appVersion: 1.2.0
     created: "2025-08-15T10:52:58.699851059Z"
     description: A Helm chart for Cube
@@ -1015,4 +1038,4 @@ entries:
     urls:
     - https://github.com/gadsme/charts/releases/download/cubestore-0.1.0/cubestore-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-02T21:42:22.619539276Z"
+generated: "2026-12-01T08:39:00.458910792Z"
